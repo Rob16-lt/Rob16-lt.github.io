@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<!--This is supposed to have contacts details.-->
+<head>
+  <title>Contact Page</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width" initial-scale="1.0">
+</head>
+
+  <!--This is the start of comment 3. This is the start of section 4 "form"-->
+  <!--MEDIA AND FORM-->
+    <body>
+      <h1>Contact Page</h1>
+  <form>
+
+    <!--Note that this is not connected to a back end so the data will go nowhere.-->
+    <label for="name">Name</label>
+    <input type="text" id="name" placeholder="Your name">
+
+    <br>
+
+    <label for="email">Email</label>
+    <input type="email" id="email" placeholder="example@email.com" minlength="5" maxlength="80" aria-describedby="password-help">
+
+    <p id="password-help">The email must be at least 6 characters long</p>
+    <br>
+
+    <label for="age" >Age</label>
+    <input type="number" id="age" placeholder="15" min="1" max="300">
+
+    <br>
+
+    <fieldset>
+      
+      <!--This is the code for the thing that asks the user that asks their opinion of this webiste-->
+      <legend>What do you think of this website?</legend>
+      <!--insert the choices here-->
+
+      <input type="radio" id="option1" name="opinion">
+      <label for="option1">Great</label>
+
+      <input type="radio" id="option2" name="opinion">
+      <label for="option2">Good</label>
+
+      <input type="radio" id="option3" name="opinion">
+      <label for="option3">Alright</label>
+
+      <input type="radio" id="option4" name="opinion">
+      <label for="option4">Bad</label>
+
+      <input type="radio" id="option5" name="opinion">
+      <label for="option5">Terrible</label>
+
+    </fieldset>
+
+    <br>
+
+    <fieldset>
+
+      <!--This is the code for the fieldset that does (insert)-->
+      <legend>How can i improve this website?</legend>
+
+      <input type="checkbox" id="option6">
+      <label for="option6" >More color</label>
+
+      <input type="checkbox" id="option7">
+      <label for="option7" >A better navigation bar</label>
+
+      <input type="checkbox" id="option8">
+      <label for="option8" >More content</label>
+
+      <input type="checkbox" id="option9">
+      <label for="option9" >More pictures</label>
+
+    </fieldset>
+
+    <label for="pullbar" >Here's a cool looking bar that you can pull</label>
+    <input type="range" id="pullbar">
+
+    <br>
+
+    <label for="dropdownlist">What's your gender?</label>
+
+    <select id="dropdownlist">
+      
+      <option>Male</option>
+      <option>Female</option>
+      <option>Other</option>
+      <option>Prefer not to say</option>
+
+    </select>
+
+    <br>
+    <br>
+      
+    <textarea placeholder="How else can i improve my site?"></textarea>
+
+    <br>
+    <br>
+
+    <button type="submit">Submit The Form</button>
+    <button type="Reset">Reset The Form</button>
+
+    <br>
+    <br>
+
+    <label for="name2">Name(disabled)</label>
+    <input for="name2" type="text" placeholder="Your name" disabled>
+
+    <br>
+    <br>
+
+    <label for="age2">Age(readonly)</label>
+    <input readonly type="number" id="age2" value="15" min="1" max="300">
+    
+    <p>This website was created by me. You may message me at <a href="875368@wcskids.net">My Email</a><address></address> </p>
+    </form>
+  <!--This is the end of comment 3. This is the end of section 4 "form"-->
+
+    <!--HTML SHOWCASE-->
+    <!--Semantic HTML-->
+    <h2>HTML showcase</h2>
+    <p>Here is a less than sign</p> &lt;
+    <p>Here is an ampersand sign </p> &#38;
+    <p>The &lt;i&gt; tag italicizes text whereas the &lt;b&gt; tag simply bolds it. </p>
+    <p>Douglas Macarthur once said, <q cite="https://www.nationalww2museum.org/war/articles/macarthur-returns-philippines">People of the Philippines, I have returned</q> after he reentered the phillipines in 1944.</p>
+    <abbr title="Federal Beareau of Investigation">F.B.I.</abbr> <sup>U.S. Agency</sup>
+    <br>
+    <abbr title="Central Intelligence Agency">C.I.A.</abbr> <sup>U.S. Agency</sup>
+
+    <p>I used a lot of <code>p</code> tags when making this website </p>
+    <pre><p>Here is An Example of the &lt;pre&gt; tag being used</p></pre>
+    <u>The &lt;u&gt; tag can be used to underline text. </u>
+    <br>
+    <s>The &lt;s&gt; tag strikes through text that is no longer accurate or should no longer be listened to.</s>
+    <br>
+    <p>The ruby element is primarily used for east asian letters like this.</p><ruby><rt>kan</rt></ruby>
+
+    <p>POUR stands for Perceivable, Operable, Understandable, Robust. Perceiveable means that users of a website should be able to detect
+      html elements with at least one of your senses. Operable means that users must be able to interact with a website regardless of what their
+      input method is. Understandable is self explanatory, it means that the website must be clear and predictable. Robust means that your website
+      must be clean and valid so that it works across browsers. WCAG are the acessibility guidelines used in this website.
+    </p>
+  
+    <p>ARIA adds information but it does not create functionality on websites.</p>
+  
+  </body>
+  </html>
